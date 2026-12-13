@@ -1,6 +1,6 @@
-# sixmoon 3
+# sixmoon 4
 
-![sixmoon 3](shots/en/home.png)
+![sixmoon 4](shots/en/home.png)
 
 **[English](#english)** · **[Português (Brasil)](#português-brasil)** · **[Español](#español)**
 
@@ -8,14 +8,22 @@
 
 ## English
 
-**sixmoon 3** is **srmoon**'s compatibility layer that runs Xbox Series games on PC, from your own dump. It is the third generation of [sixmoon](https://github.com/srmooon/sixmoon): a fast engine underneath, the cloud, a ranking and a mods store on top, and a launcher made from scratch.
+**sixmoon 4** is **srmoon**'s compatibility layer that runs Xbox Series games on PC, from your own dump. It is the fourth generation of [sixmoon](https://github.com/srmooon/sixmoon): a fast engine underneath, the cloud, a ranking and a mods store on top, and a launcher made from scratch.
 
-- **Download:** `sixmoon-setup.exe` from this repository's [Releases](https://github.com/srmooon/sixmoon3/releases/latest). It is only the installer: it fetches the newest sixmoon from the project's own releases at https://git.sixmoon.org/SrMoon/sixmoon/releases and installs it.
+- **Download:** `sixmoon-setup.exe` from this repository's [Releases](https://github.com/srmooon/sixmoon4/releases/latest). It is only the installer: it fetches the newest sixmoon from the project's own releases at https://git.sixmoon.org/SrMoon/sixmoon/releases and installs it.
 - **Code:** https://git.sixmoon.org/SrMoon/sixmoon
 - **Site:** https://sixmoon.org (requirements, "Can my PC run it?" and the live ranking)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): report bugs, ask for help, follow the news and talk to srmoon directly.
 
-### What is new in 3.0
+### What is new in 4.0
+
+- **More fps on a weaker processor:** with 6 cores, from 41 to 50 fps in our test.
+- **Fewer big freezes:** shaders the driver lost are found and made again before you play.
+- **Cheats rebuilt:** a teleport that lands on the ground, weapons, vehicles, character, clothes, body shape, world and camera.
+- **Everyone's progress:** the ranking shows how far each player has got.
+- **Saves** are written without stopping the game.
+
+### From 3.0
 
 - **A new look:** the moon behind every page, one thin dock of icons, your Discord account at its foot; the in-game F1 and F4 in the same style.
 - **Saves in the cloud:** log in with Discord; every save goes up without holding the game and comes down on another PC. It can be turned off.
@@ -34,9 +42,9 @@ Same save, RTX 5090 + Ryzen 9 9950X3D, NVIDIA only:
 
 ### How to install
 
-1. Download `sixmoon-setup.exe` from [Releases](https://github.com/srmooon/sixmoon3/releases/latest) and open it.
-2. It downloads the newest sixmoon and installs it, with a "sixmoon 3" shortcut in the Start menu (and on the desktop if you want). Coming from sixmoon 2? Its launcher updates itself; saves, shaders and settings stay.
-3. Open sixmoon 3, pick your copy of the game on **Home** and press **PLAY**.
+1. Download `sixmoon-setup.exe` from [Releases](https://github.com/srmooon/sixmoon4/releases/latest) and open it.
+2. It downloads the newest sixmoon and installs it, with a "sixmoon 4" shortcut in the Start menu (and on the desktop if you want). Coming from sixmoon 2 or 3? Its launcher updates itself; saves, shaders and settings stay.
+3. Open sixmoon 4, pick your copy of the game on **Home** and press **PLAY**.
 
 ### The launcher, page by page
 
@@ -113,14 +121,22 @@ What your PC needs, what this PC has, and the downloads the game uses.
 
 ## Português (Brasil)
 
-O **sixmoon 3** é a camada de compatibilidade do **srmoon** que roda jogos de Xbox Series no PC, a partir do seu próprio dump. É a terceira geração do [sixmoon](https://github.com/srmooon/sixmoon): um motor rápido por baixo, a nuvem, um ranking e uma loja de mods por cima, e um launcher feito do zero.
+O **sixmoon 4** é a camada de compatibilidade do **srmoon** que roda jogos de Xbox Series no PC, a partir do seu próprio dump. É a quarta geração do [sixmoon](https://github.com/srmooon/sixmoon): um motor rápido por baixo, a nuvem, um ranking e uma loja de mods por cima, e um launcher feito do zero.
 
-- **Download:** o `sixmoon-setup.exe` nas [versões (Releases)](https://github.com/srmooon/sixmoon3/releases/latest) deste repositório. Ele é só o instalador: baixa o sixmoon mais novo das versões do próprio projeto em https://git.sixmoon.org/SrMoon/sixmoon/releases e instala.
+- **Download:** o `sixmoon-setup.exe` nas [versões (Releases)](https://github.com/srmooon/sixmoon4/releases/latest) deste repositório. Ele é só o instalador: baixa o sixmoon mais novo das versões do próprio projeto em https://git.sixmoon.org/SrMoon/sixmoon/releases e instala.
 - **Código:** https://git.sixmoon.org/SrMoon/sixmoon
 - **Site:** https://sixmoon.org (requisitos, "Meu PC roda?" e o ranking ao vivo)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): mande bugs, peça ajuda, acompanhe as novidades e fale direto com o srmoon.
 
-### O que tem de novo na 3.0
+### O que tem de novo na 4.0
+
+- **Mais fps com processador fraco:** com 6 núcleos, de 41 para 50 fps no nosso teste.
+- **Menos travadas grandes:** shaders que o driver perdeu são vistos e refeitos antes de jogar.
+- **Cheats refeitos:** teleporte que pousa no chão, armas, veículos, personagem, roupas, forma do corpo, mundo e câmera.
+- **Progresso de todos:** o ranking mostra até onde cada jogador chegou.
+- **Saves** são gravados sem parar o jogo.
+
+### Da 3.0
 
 - **Visual novo:** a lua atrás de cada página, uma barra fina de ícones e a sua conta do Discord embaixo; o F1 e o F4 dentro do jogo no mesmo estilo.
 - **Saves na nuvem:** entre com o Discord; cada save sobe sem travar o jogo e desce em outro PC. Dá pra desligar.
@@ -139,9 +155,9 @@ Mesmo save, RTX 5090 + Ryzen 9 9950X3D, só NVIDIA:
 
 ### Como instalar
 
-1. Baixe o `sixmoon-setup.exe` nas [versões](https://github.com/srmooon/sixmoon3/releases/latest) e abra.
-2. Ele baixa o sixmoon mais novo e instala, com o atalho "sixmoon 3" no menu Iniciar (e na área de trabalho, se você quiser). Vindo do sixmoon 2? O launcher dele se atualiza sozinho; saves, shaders e configurações ficam.
-3. Abra o sixmoon 3, escolha a sua cópia do jogo em **Início** e aperte **JOGAR**.
+1. Baixe o `sixmoon-setup.exe` nas [versões](https://github.com/srmooon/sixmoon4/releases/latest) e abra.
+2. Ele baixa o sixmoon mais novo e instala, com o atalho "sixmoon 4" no menu Iniciar (e na área de trabalho, se você quiser). Vindo do sixmoon 2 ou 3? O launcher dele se atualiza sozinho; saves, shaders e configurações ficam.
+3. Abra o sixmoon 4, escolha a sua cópia do jogo em **Início** e aperte **JOGAR**.
 
 ### O launcher, página por página
 
@@ -218,14 +234,22 @@ O que o seu PC precisa, o que este PC tem e os downloads que o jogo usa.
 
 ## Español
 
-**sixmoon 3** es la capa de compatibilidad de **srmoon** que ejecuta juegos de Xbox Series en PC, desde tu propio dump. Es la tercera generación de [sixmoon](https://github.com/srmooon/sixmoon): un motor rápido por debajo, la nube, un ranking y una tienda de mods por encima, y un launcher hecho desde cero.
+**sixmoon 4** es la capa de compatibilidad de **srmoon** que ejecuta juegos de Xbox Series en PC, desde tu propio dump. Es la cuarta generación de [sixmoon](https://github.com/srmooon/sixmoon): un motor rápido por debajo, la nube, un ranking y una tienda de mods por encima, y un launcher hecho desde cero.
 
-- **Descarga:** `sixmoon-setup.exe` en las [versiones (Releases)](https://github.com/srmooon/sixmoon3/releases/latest) de este repositorio. Es solo el instalador: descarga el sixmoon más nuevo de las versiones del propio proyecto en https://git.sixmoon.org/SrMoon/sixmoon/releases y lo instala.
+- **Descarga:** `sixmoon-setup.exe` en las [versiones (Releases)](https://github.com/srmooon/sixmoon4/releases/latest) de este repositorio. Es solo el instalador: descarga el sixmoon más nuevo de las versiones del propio proyecto en https://git.sixmoon.org/SrMoon/sixmoon/releases y lo instala.
 - **Código:** https://git.sixmoon.org/SrMoon/sixmoon
 - **Sitio:** https://sixmoon.org (requisitos, "¿Mi PC lo corre?" y el ranking en vivo)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): reporta errores, pide ayuda, sigue las novedades y habla directo con srmoon.
 
-### Qué hay de nuevo en 3.0
+### Qué hay de nuevo en 4.0
+
+- **Más fps con un procesador débil:** con 6 núcleos, de 41 a 50 fps en nuestra prueba.
+- **Menos tirones grandes:** los shaders que el driver perdió se encuentran y se rehacen antes de jugar.
+- **Trucos rehechos:** teletransporte que aterriza en el suelo, armas, vehículos, personaje, ropa, forma del cuerpo, mundo y cámara.
+- **Progreso de todos:** el ranking muestra hasta dónde llegó cada jugador.
+- **Las partidas** se guardan sin parar el juego.
+
+### De la 3.0
 
 - **Aspecto nuevo:** la luna detrás de cada página, una barra fina de iconos y tu cuenta de Discord abajo; el F1 y el F4 del juego con el mismo estilo.
 - **Partidas en la nube:** entra con Discord; cada partida sube sin trabar el juego y baja en otro PC. Se puede apagar.
@@ -244,9 +268,9 @@ Misma partida, RTX 5090 + Ryzen 9 9950X3D, solo NVIDIA:
 
 ### Cómo instalar
 
-1. Descarga `sixmoon-setup.exe` de las [versiones](https://github.com/srmooon/sixmoon3/releases/latest) y ábrelo.
-2. Descarga el sixmoon más nuevo y lo instala, con el acceso directo "sixmoon 3" en el menú Inicio (y en el escritorio si quieres). ¿Vienes de sixmoon 2? Su launcher se actualiza solo; partidas, shaders y ajustes se quedan.
-3. Abre sixmoon 3, elige tu copia del juego en **Inicio** y pulsa **JUGAR**.
+1. Descarga `sixmoon-setup.exe` de las [versiones](https://github.com/srmooon/sixmoon4/releases/latest) y ábrelo.
+2. Descarga el sixmoon más nuevo y lo instala, con el acceso directo "sixmoon 4" en el menú Inicio (y en el escritorio si quieres). ¿Vienes de sixmoon 2 o 3? Su launcher se actualiza solo; partidas, shaders y ajustes se quedan.
+3. Abre sixmoon 4, elige tu copia del juego en **Inicio** y pulsa **JUGAR**.
 
 ### El launcher, página por página
 
