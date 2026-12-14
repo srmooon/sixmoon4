@@ -54,7 +54,7 @@ Play, the ranked playthrough, and what needs you now: an update, the recommended
 ![Home](shots/en/home.png)
 
 #### Ranking
-Most achievements, fastest platinum and speedrun, with your place. The top 3 by time needs a checked video.
+How far each player has got, most achievements, fastest platinum and speedrun, with your place. The top 3 by time needs a checked video.
 
 ![Ranking](shots/en/ranking.png)
 
@@ -74,7 +74,7 @@ What you earned and what is left, with a bar and a filter.
 ![Trophies](shots/en/achieve.png)
 
 #### Settings
-The modes as cards (Quality, Balanced, Performance, Max performance, Portwatch test, Custom) and each setting by section: Picture, Light, System, Controls. The same as the F1 menu.
+The modes as cards (Quality, Balanced, Performance, Max performance, Portwatch test, Custom) and each setting by section: Picture, Light, On screen, System, Controls. The same as the F1 menu.
 
 ![Settings](shots/en/settings.png)
 
@@ -89,7 +89,7 @@ Back up the save, the folders, a backup before every start, and going back to an
 ![Saves](shots/en/saves.png)
 
 #### Cheats
-The cheats that are on from the start. Every cheat is on F4 while playing.
+They come with sixmoon and are on F4 while playing. With cheats on, achievements are off.
 
 ![Cheats](shots/en/cheats.png)
 
@@ -99,7 +99,7 @@ Controls, Requirements, Tools, What's new, Discord and About.
 ![More](shots/en/more.png)
 
 #### Tools
-Logs and sending the log to srmoon, the shader preparation's intensity, the language (Português, English, Español), installing and shortcuts.
+Logs and sending the log to srmoon, the update check, the language (Português, English, Español), installing and shortcuts.
 
 ![Tools](shots/en/tools.png)
 
@@ -167,7 +167,7 @@ Jogar, a partida ranqueada e o que precisa de você agora: uma atualização, a 
 ![Início](shots/pt/home.png)
 
 #### Ranking
-Mais conquistas, platina mais rápido e speedrun, com a sua posição. O top 3 de tempo precisa de vídeo conferido.
+O progresso de todos, mais conquistas, platina mais rápido e speedrun, com a sua posição. O top 3 de tempo precisa de vídeo conferido.
 
 ![Ranking](shots/pt/ranking.png)
 
@@ -187,7 +187,7 @@ O que você ganhou e o que falta, com uma barra e um filtro.
 ![Conquistas](shots/pt/achieve.png)
 
 #### Ajustes
-Os modos em cartões (Qualidade, Equilibrado, Desempenho, Desempenho máximo, Teste do Portwatch, Personalizado) e cada configuração por seção: Imagem, Luz, Sistema, Controles. O mesmo que o menu F1.
+Os modos em cartões (Qualidade, Equilibrado, Desempenho, Desempenho máximo, Teste do Portwatch, Personalizado) e cada configuração por seção: Imagem, Luz, Na tela, Sistema, Controles. O mesmo que o menu F1.
 
 ![Ajustes](shots/pt/settings.png)
 
@@ -202,7 +202,7 @@ Copiar o save, as pastas, cópia antes de cada abertura e voltar pra qualquer c�
 ![Saves](shots/pt/saves.png)
 
 #### Cheats
-Os cheats que já começam ligados. Todos os cheats ficam no F4 durante o jogo.
+Já vêm com o sixmoon e ficam no F4 durante o jogo. Com os cheats ativados, as conquistas ficam desligadas.
 
 ![Cheats](shots/pt/cheats.png)
 
@@ -212,7 +212,7 @@ Controles, Requisitos, Ferramentas, Novidades, Discord e Sobre.
 ![Mais](shots/pt/more.png)
 
 #### Ferramentas
-Logs e enviar o log pro srmoon, a intensidade da preparação dos shaders, o idioma (Português, English, Español), instalar e atalhos.
+Logs e enviar o log pro srmoon, a procura de atualizações, o idioma (Português, English, Español), instalar e atalhos.
 
 ![Ferramentas](shots/pt/tools.png)
 
@@ -280,7 +280,7 @@ Jugar, la partida clasificatoria y lo que te necesita ahora: una actualización,
 ![Inicio](shots/es/home.png)
 
 #### Ranking
-Más logros, platino más rápido y speedrun, con tu puesto. El top 3 por tiempo necesita un video revisado.
+El progreso de todos, más logros, platino más rápido y speedrun, con tu puesto. El top 3 por tiempo necesita un video revisado.
 
 ![Ranking](shots/es/ranking.png)
 
@@ -300,7 +300,7 @@ Lo que ganaste y lo que falta, con una barra y un filtro.
 ![Logros](shots/es/achieve.png)
 
 #### Ajustes
-Los modos en tarjetas (Calidad, Equilibrado, Rendimiento, Rendimiento máximo, Prueba de Portwatch, Personalizado) y cada ajuste por sección: Imagen, Luz, Sistema, Controles. Lo mismo que el menú F1.
+Los modos en tarjetas (Calidad, Equilibrado, Rendimiento, Rendimiento máximo, Prueba de Portwatch, Personalizado) y cada ajuste por sección: Imagen, Luz, En pantalla, Sistema, Controles. Lo mismo que el menú F1.
 
 ![Ajustes](shots/es/settings.png)
 
@@ -315,7 +315,7 @@ Copiar la partida, las carpetas, una copia antes de cada inicio y volver a cualq
 ![Partidas](shots/es/saves.png)
 
 #### Trucos
-Los trucos que empiezan activados. Todos los trucos están en F4 mientras juegas.
+Vienen con sixmoon y están en F4 mientras juegas. Con los trucos activados, los logros quedan desactivados.
 
 ![Trucos](shots/es/cheats.png)
 
@@ -325,7 +325,7 @@ Controles, Requisitos, Herramientas, Novedades, Discord y Acerca de.
 ![Más](shots/es/more.png)
 
 #### Herramientas
-Logs y enviar el log a srmoon, la intensidad de la preparación de shaders, el idioma (Português, English, Español), instalar y accesos directos.
+Logs y enviar el log a srmoon, la búsqueda de actualizaciones, el idioma (Português, English, Español), instalar y accesos directos.
 
 ![Herramientas](shots/es/tools.png)
 
