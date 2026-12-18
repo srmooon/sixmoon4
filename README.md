@@ -1,6 +1,6 @@
-# sixmoon 5
+# sixmoon 6
 
-![sixmoon 5](shots/en/home.png)
+![sixmoon 6](shots/en/home.png)
 
 **[English](#english)** · **[Português (Brasil)](#português-brasil)** · **[Español](#español)**
 
@@ -8,14 +8,20 @@
 
 ## English
 
-**sixmoon 5** is **srmoon**'s compatibility layer that runs Xbox Series games on PC, from your own dump. It is the fifth generation of [sixmoon](https://github.com/srmooon/sixmoon): a fast engine underneath, the cloud, a ranking and a mods store on top, and a launcher made from scratch.
+**sixmoon 6** is **srmoon**'s compatibility layer that runs Xbox Series games on PC, from your own dump. It is the sixth generation of [sixmoon](https://github.com/srmooon/sixmoon): a fast engine underneath, the cloud, a ranking and a mods store on top, and a launcher made from scratch.
 
-- **Download:** `sixmoon-setup.exe` from this repository's [Releases](https://github.com/srmooon/sixmoon5/releases/latest). It is only the installer: it fetches the newest sixmoon from the project's own releases at https://git.sixmoon.org/SrMoon/sixmoon/releases and installs it.
+- **Download:** `sixmoon-setup.exe` from this repository's [Releases](https://github.com/srmooon/sixmoon6/releases/latest). It is only the installer: it fetches the newest sixmoon from the project's own releases at https://git.sixmoon.org/SrMoon/sixmoon/releases and installs it.
 - **Code:** https://git.sixmoon.org/SrMoon/sixmoon
 - **Site:** https://sixmoon.org (requirements, "Can my PC run it?" and the live ranking)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): report bugs, ask for help, follow the news and talk to srmoon directly.
 
-### What is new in 5.0
+### What is new in 6.0
+
+- **Minigames while the shaders are prepared:** six games and a 71-question quiz in the preparation window; the game starts by itself at the end. A sixmoon idea: we know of no other port that has it.
+- **Fewer memory crashes:** the game's memory is used bit by bit, so it no longer closes with a small or disabled page file. The launcher warns under 16 GB of RAM.
+- **It is sixmoon 6 now:** the shortcut is renamed by itself; saves, settings and the install folder stay.
+
+### From 5.0
 
 - **Faster shaders:** new clean-up passes in the shader translator, brought in by **MrKitanoX**. On an RTX 5060 Ti (Series S profile, 1080p, DLSS Quality), from 31-33 to 37-39 fps.
 - **Checked on every shader:** each of the game's 26,000 shaders is run before and after the passes by the shader oracle.
@@ -48,9 +54,9 @@ Same save, RTX 5090 + Ryzen 9 9950X3D, NVIDIA only:
 
 ### How to install
 
-1. Download `sixmoon-setup.exe` from [Releases](https://github.com/srmooon/sixmoon5/releases/latest) and open it.
-2. It downloads the newest sixmoon and installs it, with a "sixmoon 5" shortcut in the Start menu (and on the desktop if you want). Coming from sixmoon 2, 3 or 4? Its launcher updates itself; saves, shaders and settings stay.
-3. Open sixmoon 5, pick your copy of the game on **Home** and press **PLAY**.
+1. Download `sixmoon-setup.exe` from [Releases](https://github.com/srmooon/sixmoon6/releases/latest) and open it.
+2. It downloads the newest sixmoon and installs it, with a "sixmoon 6" shortcut in the Start menu (and on the desktop if you want). Coming from sixmoon 2, 3, 4 or 5? Its launcher updates itself; saves, shaders and settings stay.
+3. Open sixmoon 6, pick your copy of the game on **Home** and press **PLAY**.
 
 ### The launcher, page by page
 
@@ -127,14 +133,20 @@ What your PC needs, what this PC has, and the downloads the game uses.
 
 ## Português (Brasil)
 
-O **sixmoon 5** é a camada de compatibilidade do **srmoon** que roda jogos de Xbox Series no PC, a partir do seu próprio dump. É a quinta geração do [sixmoon](https://github.com/srmooon/sixmoon): um motor rápido por baixo, a nuvem, um ranking e uma loja de mods por cima, e um launcher feito do zero.
+O **sixmoon 6** é a camada de compatibilidade do **srmoon** que roda jogos de Xbox Series no PC, a partir do seu próprio dump. É a sexta geração do [sixmoon](https://github.com/srmooon/sixmoon): um motor rápido por baixo, a nuvem, um ranking e uma loja de mods por cima, e um launcher feito do zero.
 
-- **Download:** o `sixmoon-setup.exe` nas [versões (Releases)](https://github.com/srmooon/sixmoon5/releases/latest) deste repositório. Ele é só o instalador: baixa o sixmoon mais novo das versões do próprio projeto em https://git.sixmoon.org/SrMoon/sixmoon/releases e instala.
+- **Download:** o `sixmoon-setup.exe` nas [versões (Releases)](https://github.com/srmooon/sixmoon6/releases/latest) deste repositório. Ele é só o instalador: baixa o sixmoon mais novo das versões do próprio projeto em https://git.sixmoon.org/SrMoon/sixmoon/releases e instala.
 - **Código:** https://git.sixmoon.org/SrMoon/sixmoon
 - **Site:** https://sixmoon.org (requisitos, "Meu PC roda?" e o ranking ao vivo)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): mande bugs, peça ajuda, acompanhe as novidades e fale direto com o srmoon.
 
-### O que tem de novo na 5.0
+### O que tem de novo na 6.0
+
+- **Minijogos enquanto os shaders são preparados:** seis jogos e um quiz de 71 perguntas na janela da preparação; o jogo abre sozinho no fim. Ideia do sixmoon: não conhecemos outro port que tenha isso.
+- **Menos travas de memória:** a memória do jogo é usada aos poucos, e ele não fecha mais com o arquivo de paginação pequeno ou desligado. O launcher avisa com menos de 16 GB de RAM.
+- **Agora é sixmoon 6:** o atalho troca de nome sozinho; saves, configurações e a pasta de instalação ficam.
+
+### Da 5.0
 
 - **Shaders mais rápidos:** novos passes de limpeza no tradutor de shaders, trazidos pelo **MrKitanoX**. Numa RTX 5060 Ti (perfil Series S, 1080p, DLSS Qualidade), de 31-33 para 37-39 fps.
 - **Conferido em todos os shaders:** cada um dos 26 mil shaders do jogo é rodado antes e depois dos passes pelo oráculo de shaders.
@@ -167,9 +179,9 @@ Mesmo save, RTX 5090 + Ryzen 9 9950X3D, só NVIDIA:
 
 ### Como instalar
 
-1. Baixe o `sixmoon-setup.exe` nas [versões](https://github.com/srmooon/sixmoon5/releases/latest) e abra.
-2. Ele baixa o sixmoon mais novo e instala, com o atalho "sixmoon 5" no menu Iniciar (e na área de trabalho, se você quiser). Vindo do sixmoon 2, 3 ou 4? O launcher dele se atualiza sozinho; saves, shaders e configurações ficam.
-3. Abra o sixmoon 5, escolha a sua cópia do jogo em **Início** e aperte **JOGAR**.
+1. Baixe o `sixmoon-setup.exe` nas [versões](https://github.com/srmooon/sixmoon6/releases/latest) e abra.
+2. Ele baixa o sixmoon mais novo e instala, com o atalho "sixmoon 6" no menu Iniciar (e na área de trabalho, se você quiser). Vindo do sixmoon 2, 3, 4 ou 5? O launcher dele se atualiza sozinho; saves, shaders e configurações ficam.
+3. Abra o sixmoon 6, escolha a sua cópia do jogo em **Início** e aperte **JOGAR**.
 
 ### O launcher, página por página
 
@@ -246,14 +258,20 @@ O que o seu PC precisa, o que este PC tem e os downloads que o jogo usa.
 
 ## Español
 
-**sixmoon 5** es la capa de compatibilidad de **srmoon** que ejecuta juegos de Xbox Series en PC, desde tu propio dump. Es la quinta generación de [sixmoon](https://github.com/srmooon/sixmoon): un motor rápido por debajo, la nube, un ranking y una tienda de mods por encima, y un launcher hecho desde cero.
+**sixmoon 6** es la capa de compatibilidad de **srmoon** que ejecuta juegos de Xbox Series en PC, desde tu propio dump. Es la sexta generación de [sixmoon](https://github.com/srmooon/sixmoon): un motor rápido por debajo, la nube, un ranking y una tienda de mods por encima, y un launcher hecho desde cero.
 
-- **Descarga:** `sixmoon-setup.exe` en las [versiones (Releases)](https://github.com/srmooon/sixmoon5/releases/latest) de este repositorio. Es solo el instalador: descarga el sixmoon más nuevo de las versiones del propio proyecto en https://git.sixmoon.org/SrMoon/sixmoon/releases y lo instala.
+- **Descarga:** `sixmoon-setup.exe` en las [versiones (Releases)](https://github.com/srmooon/sixmoon6/releases/latest) de este repositorio. Es solo el instalador: descarga el sixmoon más nuevo de las versiones del propio proyecto en https://git.sixmoon.org/SrMoon/sixmoon/releases y lo instala.
 - **Código:** https://git.sixmoon.org/SrMoon/sixmoon
 - **Sitio:** https://sixmoon.org (requisitos, "¿Mi PC lo corre?" y el ranking en vivo)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): reporta errores, pide ayuda, sigue las novedades y habla directo con srmoon.
 
-### Qué hay de nuevo en 5.0
+### Qué hay de nuevo en 6.0
+
+- **Minijuegos mientras se preparan los shaders:** seis juegos y un quiz de 71 preguntas en la ventana de preparación; el juego se abre solo al final. Idea de sixmoon: no conocemos otro port que lo tenga.
+- **Menos cierres por memoria:** la memoria del juego se usa poco a poco, y ya no se cierra con el archivo de paginación pequeño o desactivado. El launcher avisa con menos de 16 GB de RAM.
+- **Ahora es sixmoon 6:** el acceso directo cambia de nombre solo; partidas, ajustes y la carpeta de instalación se quedan.
+
+### De 5.0
 
 - **Shaders más rápidos:** nuevos pases de limpieza en el traductor de shaders, traídos por **MrKitanoX**. En una RTX 5060 Ti (perfil Series S, 1080p, DLSS Calidad), de 31-33 a 37-39 fps.
 - **Comprobado en todos los shaders:** cada uno de los 26 mil shaders del juego se ejecuta antes y después de los pases con el oráculo de shaders.
@@ -286,9 +304,9 @@ Misma partida, RTX 5090 + Ryzen 9 9950X3D, solo NVIDIA:
 
 ### Cómo instalar
 
-1. Descarga `sixmoon-setup.exe` de las [versiones](https://github.com/srmooon/sixmoon5/releases/latest) y ábrelo.
-2. Descarga el sixmoon más nuevo y lo instala, con el acceso directo "sixmoon 5" en el menú Inicio (y en el escritorio si quieres). ¿Vienes de sixmoon 2, 3 o 4? Su launcher se actualiza solo; partidas, shaders y ajustes se quedan.
-3. Abre sixmoon 5, elige tu copia del juego en **Inicio** y pulsa **JUGAR**.
+1. Descarga `sixmoon-setup.exe` de las [versiones](https://github.com/srmooon/sixmoon6/releases/latest) y ábrelo.
+2. Descarga el sixmoon más nuevo y lo instala, con el acceso directo "sixmoon 6" en el menú Inicio (y en el escritorio si quieres). ¿Vienes de sixmoon 2, 3, 4 o 5? Su launcher se actualiza solo; partidas, shaders y ajustes se quedan.
+3. Abre sixmoon 6, elige tu copia del juego en **Inicio** y pulsa **JUGAR**.
 
 ### El launcher, página por página
 
