@@ -15,6 +15,15 @@
 - **Site:** https://sixmoon.org (requirements, "Can my PC run it?" and the live ranking)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): report bugs, ask for help, follow the news and talk to srmoon directly.
 
+### What is new in 6.1
+
+- **NVIDIA, AMD and Intel, each with its own build:** the installer and the update bring all three, and the launcher opens your card's by itself (its tag beside the 6: NVIDIA green, AMD red, Intel blue), with buttons to switch. Saves, settings and achievements are shared.
+  - **NVIDIA:** DLSS, frame generation up to 6x, Reflex.
+  - **AMD (a trial):** Radeon RX 6000 or newer, FSR 4 / FSR 3.1 with 2x frame generation, and Radeon fixes.
+  - **Intel (a trial):** Intel Arc, XeSS, XeSS frame generation up to 4x, XeLL.
+  - The AMD and Intel builds are not yet tested on such cards: if you have one, play and use **Send log**.
+- **A tutorial in the launcher:** bubbles that show each part, with Next, Back and Skip.
+
 ### What is new in 6.0
 
 - **Minigames while the shaders are prepared:** six games and a 71-question quiz in the preparation window; the game starts by itself at the end. A sixmoon idea: we know of no other port that has it.
@@ -122,7 +131,7 @@ What your PC needs, what this PC has, and the downloads the game uses.
 
 ### Requirements
 
-- An NVIDIA GeForce RTX graphics card with 10 GB of video memory or more (RTX 3080 10 GB, RTX 3060 12 GB and up). With less, the launcher warns you, but the game still starts. AMD and Intel cards are not supported.
+- An NVIDIA GeForce RTX graphics card with 10 GB of video memory or more (RTX 3080 10 GB, RTX 3060 12 GB and up). With less, the launcher warns you, but the game still starts. AMD Radeon RX 6000 or newer and Intel Arc cards run their own builds, still a trial.
 - Windows 10/11, 64-bit.
 - 16 GB of RAM at least, 32 GB recommended.
 - Your own dump of the game (not included).
@@ -139,6 +148,15 @@ O **sixmoon 6** é a camada de compatibilidade do **srmoon** que roda jogos de X
 - **Código:** https://git.sixmoon.org/SrMoon/sixmoon
 - **Site:** https://sixmoon.org (requisitos, "Meu PC roda?" e o ranking ao vivo)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): mande bugs, peça ajuda, acompanhe as novidades e fale direto com o srmoon.
+
+### O que tem de novo na 6.1
+
+- **NVIDIA, AMD e Intel, cada uma com a sua versão:** o instalador e a atualização trazem as três, e o launcher abre sozinho a da sua placa (a etiqueta ao lado do 6: NVIDIA verde, AMD vermelha, Intel azul), com botões para trocar. Saves, configurações e conquistas são os mesmos.
+  - **NVIDIA:** DLSS, geração de quadros até 6x, Reflex.
+  - **AMD (em teste):** Radeon RX 6000 ou mais nova, FSR 4 / FSR 3.1 com geração de quadros 2x, e consertos para Radeon.
+  - **Intel (em teste):** Intel Arc, XeSS, geração de quadros do XeSS até 4x, XeLL.
+  - As versões AMD e Intel ainda não foram testadas nessas placas: se você tem uma, jogue e use **Enviar log**.
+- **Um tutorial no launcher:** balões que mostram cada parte, com Próximo, Voltar e Pular.
 
 ### O que tem de novo na 6.0
 
@@ -247,7 +265,7 @@ O que o seu PC precisa, o que este PC tem e os downloads que o jogo usa.
 
 ### Requisitos
 
-- Uma placa de vídeo NVIDIA GeForce RTX com 10 GB de memória de vídeo ou mais (RTX 3080 10 GB, RTX 3060 12 GB pra cima). Com menos, o launcher avisa, mas o jogo abre. Placas AMD e Intel não são suportadas.
+- Uma placa de vídeo NVIDIA GeForce RTX com 10 GB de memória de vídeo ou mais (RTX 3080 10 GB, RTX 3060 12 GB pra cima). Com menos, o launcher avisa, mas o jogo abre. Placas AMD Radeon RX 6000 ou mais nova e Intel Arc rodam versões próprias, ainda em teste.
 - Windows 10/11, 64 bits.
 - 16 GB de RAM no mínimo, 32 GB recomendado.
 - O seu próprio dump do jogo (não vem junto).
@@ -264,6 +282,15 @@ O que o seu PC precisa, o que este PC tem e os downloads que o jogo usa.
 - **Código:** https://git.sixmoon.org/SrMoon/sixmoon
 - **Sitio:** https://sixmoon.org (requisitos, "¿Mi PC lo corre?" y el ranking en vivo)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): reporta errores, pide ayuda, sigue las novedades y habla directo con srmoon.
+
+### Qué hay de nuevo en 6.1
+
+- **NVIDIA, AMD e Intel, cada una con su versión:** el instalador y la actualización traen las tres, y el launcher abre sola la de tu tarjeta (la etiqueta junto al 6: NVIDIA verde, AMD roja, Intel azul), con botones para cambiar. Partidas, ajustes y logros son los mismos.
+  - **NVIDIA:** DLSS, generación de cuadros hasta 6x, Reflex.
+  - **AMD (en prueba):** Radeon RX 6000 o más nueva, FSR 4 / FSR 3.1 con generación de cuadros 2x, y arreglos para Radeon.
+  - **Intel (en prueba):** Intel Arc, XeSS, generación de cuadros de XeSS hasta 4x, XeLL.
+  - Las versiones AMD e Intel aún no se probaron en esas tarjetas: si tienes una, juega y usa **Enviar log**.
+- **Un tutorial en el launcher:** burbujas que muestran cada parte, con Siguiente, Volver y Saltar.
 
 ### Qué hay de nuevo en 6.0
 
@@ -372,7 +399,7 @@ Lo que tu PC necesita, lo que tiene este PC y las descargas que usa el juego.
 
 ### Requisitos
 
-- Una tarjeta gráfica NVIDIA GeForce RTX con 10 GB de memoria de vídeo o más (RTX 3080 10 GB, RTX 3060 12 GB en adelante). Con menos, el launcher avisa, pero el juego abre. Las tarjetas AMD e Intel no son compatibles.
+- Una tarjeta gráfica NVIDIA GeForce RTX con 10 GB de memoria de vídeo o más (RTX 3080 10 GB, RTX 3060 12 GB en adelante). Con menos, el launcher avisa, pero el juego abre. Las tarjetas AMD Radeon RX 6000 o más nuevas e Intel Arc usan versiones propias, aún en prueba.
 - Windows 10/11, 64 bits.
 - 16 GB de RAM como mínimo, 32 GB recomendado.
 - Tu propio dump del juego (no incluido).
